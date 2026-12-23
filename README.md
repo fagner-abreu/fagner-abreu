@@ -1,16 +1,29 @@
-## Hi there 👋
+# Fagner Abreu
 
-<!--
-**fagner-abreu/fagner-abreu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crédito • analytics • IA aplicada
 
-Here are some ideas to get you started:
+Trabalho na interseção entre crédito, estratégia e tecnologia. Estruturo problemas em hipóteses, evidências, alternativas e propostas de decisão.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de trabalho
+
+**Estratégia de crédito:** políticas, alavancas de decisão e trade-offs.
+
+**Analytics:** desempenho de carteiras e coortes, métricas e hipóteses.
+
+**IA aplicada:** skills e prompts para apoiar tarefas analíticas, com revisão humana.
+
+**Produto:** protótipos que traduzem fluxos de decisão em experiências.
+
+## Projetos selecionados
+
+### Apoio à decisão de crédito
+Protótipo em colaboração que explora análises, IA e revisão humana. A demonstração usa dados sintéticos; não é um produto em produção.
+
+### Skills para crédito e IA
+Catálogo navegável que organiza tarefas analíticas em skills e prompts. Material em revisão.
+
+### Coortes e política de decisão
+Estudo de desempenho por coorte e dos trade-offs entre cortes, risco e recursos.
+
+## Como penso
+Problema → hipóteses → evidências → alternativas → decisão → acompanhamento
