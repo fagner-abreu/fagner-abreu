@@ -10,7 +10,7 @@ Trabalho na interseção entre crédito, estratégia e tecnologia. Estruturo pro
 
 **Estratégia de crédito:** políticas, alavancas de decisão e trade-offs.
 
-**Analytics:** desempenho de carteiras e coortes, métricas e hipóteses.
+**Analytics:** desempenho de carteiras e safras, métricas e hipóteses.
 
 **IA aplicada:** skills e prompts para apoiar tarefas analíticas, com revisão humana.
 
@@ -24,8 +24,8 @@ Protótipo em colaboração que explora análises, IA e revisão humana. A demon
 ### Skills para crédito e IA
 Catálogo navegável que organiza tarefas analíticas em skills e prompts. Material em revisão.
 
-### Coortes e política de decisão
-Estudo de desempenho por coorte e dos trade-offs entre cortes, risco e recursos.
+### Safras e política de decisão
+Estudo de desempenho por safra e dos trade-offs entre cortes, risco e recursos.
 
 ## Como penso
 Problema → hipóteses → evidências → alternativas → decisão → acompanhamento
