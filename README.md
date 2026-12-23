@@ -1,5 +1,7 @@
 # Fagner Abreu
 
+[English](README.en.md)
+
 Crédito • analytics • IA aplicada
 
 Trabalho na interseção entre crédito, estratégia e tecnologia. Estruturo problemas em hipóteses, evidências, alternativas e propostas de decisão.
